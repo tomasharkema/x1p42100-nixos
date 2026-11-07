@@ -81,6 +81,26 @@ in {
   #      IdentityAgent ~/.1password/agent.sock
   #   '';
   # };
+  programs.nix-ld.enable = true;
+  programs.nix-ld.libraries = with pkgs; [
+    pango.out
+    wayland.out
+    gtk4.out
+    gtk3.out
+    glib.out
+    glibc.out
+    cairo.out
+    gdk-pixbuf.out
+    webkitgtk_4_1.out
+    libx11.out
+    libsm.out
+    libxkbcommon.out
+    fontconfig
+    libpng
+    libjpeg
+    libtiff
+    libwebp
+  ];
 
   programs.direnv.enable = true;
 
@@ -135,6 +155,7 @@ in {
     fzf
     gcc
     gdu
+    unzip
     gh
     ghostty
     git

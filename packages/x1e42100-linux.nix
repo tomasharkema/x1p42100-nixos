@@ -13,7 +13,6 @@
       rev = "jg/ubuntu-qcom-x1e-6.19.y";
       sha256 = "sha256-tttTEDmPLkoGgyn7XNd4OF8roffiddgvPnL+oMd/x1o=";
     };
-
     linux_7_1 = {
       version = "7.1.2";
       # rev = "jg/ubuntu-qcom-x1e-7.1.y";

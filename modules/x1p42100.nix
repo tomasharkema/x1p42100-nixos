@@ -72,9 +72,9 @@ in {
         consoleMode = "max";
         extraFiles =
           {
-            "EFI/systemd/drivers/slbounceaa64.efi" = "${slbounce}/slbounce.efi";
+            # "EFI/systemd/drivers/slbounceaa64.efi" = "${slbounce}/slbounce.efi";
             "EFI/systemd/drivers/qebspilaa64.efi" = "${qebspil}/qebspilaa64.efi";
-            "EFI/systemd/drivers/dtbloaderaa64.efi" = "${dtbloader-new}/share/dtbloader/efi/dtbloader.efi";
+            # "EFI/systemd/drivers/dtbloaderaa64.efi" = "${dtbloader-new}/share/dtbloader/efi/dtbloader.efi";
           }
           // boot-firmware;
       };
